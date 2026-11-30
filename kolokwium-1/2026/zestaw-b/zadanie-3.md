@@ -37,13 +37,10 @@ $$f(x) = \frac{1}{x \ln 10} \quad \text{dla } 1 \le x \le 10, \qquad f(x) = 0 \t
 ### d) (5 pkt)
 
 $$E(X^k) = \int_1^{10} x^k \cdot \frac{1}{x\ln 10}\,dx = \frac{1}{\ln 10}\int_1^{10} x^{k-1}\,dx = \frac{10^k - 1}{k \ln 10}.$$
-(Np. dla $k = 1$: $E(X) = \frac{9}{\ln 10} \approx 3.91$, a mediana $\sqrt{10} \approx 3.16$, więc $E(X)$ jest większa od mediany (rozkład jest prawoskośny – długi ogon w stronę dużych wartości).)
 
 ### e) (5 pkt)
 
 Dla $a \in [1, \theta/2]$ oba końce przedziału leżą w $[1, \theta]$ ($2a \le \theta$), więc z $P(a \le X \le b) = F(b) - F(a)$ (rozkład jest ciągły, więc to, czy końce należą do przedziału, nie ma znaczenia):
 $$P(a \le X \le 2a) = F(2a) - F(a) = \frac{\ln(2a) - \ln a}{\ln \theta} = \frac{\ln 2}{\ln \theta},$$
 a dla $\theta = 10$ z b): $\log_{10} 2 \approx 0.30$.
-Wynik nie zależy od $a$: przedział od $a$ do $2a$ ma tę samą szansę, gdziekolwiek leży (niezmienniczość skali – gęstość $\frac{1}{x \ln \theta}$ maleje dokładnie tak szybko, jak przedział się wydłuża).
-
-Uwaga (poza kolokwium): to rozkład z prawa Benforda – przy $a = 1$ wynik $\log_{10} 2 \approx 0.30$ to prawdopodobieństwo, że pierwszą cyfrą „typowej” liczby z danych rzeczywistych jest $1$.
+Wynik nie zależy od $a$: przedział od $a$ do $2a$ ma tę samą szansę, gdziekolwiek leży.
