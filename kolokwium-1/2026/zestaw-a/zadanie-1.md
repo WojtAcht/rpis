@@ -18,7 +18,7 @@ d)  (8 pkt) Prowadzący sprawdza pracę $n$ detektorami tego typu (jeśli wiadom
 
 **Oznaczenia:** $C$ – pracę napisał Claude, $C'$ – student samodzielnie, $D_k$ – $k$-ty detektor oznaczył pracę jako podejrzaną ($k = 1, 2$). Z treści:
 $$P(C) = 0.1, \quad P(C') = 0.9, \quad P(D_k \mid C) = 0.9, \quad P(D_k \mid C') = 0.2,$$
-a zdarzenia $D_1$, $D_2$ są warunkowo niezależne względem $C$ oraz względem $C'$ (tak należy odczytać założenie: $P(D_2 \mid D_1 \cap C) = P(D_2 \mid C)$, równoważnie $P(D_1 \cap D_2 \mid C) = P(D_1 \mid C)P(D_2 \mid C)$, i tak samo dla $C'$; to samo dla wyniku „nie oznaczył”).
+a zdarzenia $D_1$, $D_2$ są warunkowo niezależne względem $C$ oraz względem $C'$ (tak należy odczytać założenie: $P(D_1 \cap D_2 \mid C) = P(D_1 \mid C)P(D_2 \mid C)$, i tak samo dla $C'$; to samo dla wyniku „nie oznaczył”).
 
 ### a) (7 pkt)
 
@@ -47,7 +47,5 @@ Nie ma tu sprzeczności z treścią: założono niezależność *warunkową* (pr
 Niech $S_n$ – praca uznana za podejrzaną (co najmniej jeden z $n$ detektorów ją oznaczył). Przechodzimy do zdarzenia przeciwnego: żaden detektor nie oznaczył pracy. Przy ustalonym autorze wyniki detektorów są niezależne, więc
 $$P(S_n \mid C') = 1 - P(D_1' \cap \ldots \cap D_n' \mid C') = 1 - 0.8^n.$$
 $1 - 0.8^n > \frac12 \iff 0.8^n < \frac12$: dla $n = 3$ mamy $0.8^3 = 0.512$, dla $n = 4$ mamy $0.8^4 = 0.4096$. Prawdopodobieństwo przekracza $\frac12$ od $n = 4$ (np. przy $n = 4$ wynosi $\approx 0.59$).
-
-Uwaga (poza kolokwium): przy tej regule $P(C \mid S_n) \to 0.1$ dla $n \to \infty$ – prawie każda praca zostaje uznana za podejrzaną, więc ta informacja przestaje cokolwiek mówić o autorze.
 
 Źródło: J. Blitzstein, J. Hwang, *Introduction to Probability*, rozdz. 2 (przykłady z testem na rzadką chorobę i dwoma warunkowo niezależnymi wynikami testu); zmieniony kontekst i liczby, podpunkt d) dopisany.

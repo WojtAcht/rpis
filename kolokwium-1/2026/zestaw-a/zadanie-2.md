@@ -19,7 +19,7 @@ Niech $\Omega$ będzie przestrzenią zdarzeń elementarnych, a $\Sigma$ $\sigma$
 
 -   dla każdego ciągu **parami rozłącznych** zdarzeń $A_1, A_2, \ldots \in \Sigma$ zachodzi $P\left(\bigcup_{i=1}^\infty A_i\right) = \sum_{i=1}^\infty P(A_i)$ ($\sigma$-addytywność).
 
-Przykładowe własności (Tw. 2.3): $P(\emptyset) = 0$; addytywność dla skończonej liczby zdarzeń parami rozłącznych; $P(A') = 1 - P(A)$; $P(A \cup B) = P(A) + P(B) - P(A \cap B)$; $A \subset B \Rightarrow P(A) \le P(B)$; ciągłość względem ciągów wstępujących i zstępujących.
+Przykładowe własności (Tw. 2.3): $P(\emptyset) = 0$; addytywność dla skończonej liczby zdarzeń parami rozłącznych; $P(A') = 1 - P(A)$; $P(A \cup B) = P(A) + P(B) - P(A \cap B)$; $A \subset B \Rightarrow P(A) \le P(B)$.
 
 ### b) (10 pkt)
 

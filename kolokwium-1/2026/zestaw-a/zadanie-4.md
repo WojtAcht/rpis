@@ -22,8 +22,10 @@ $$N \sim Geom(0.7), \qquad P(N = k) = 0.3^{\,k-1} \cdot 0.7, \quad k = 1, 2, \do
 
 ### b) (5 pkt)
 
-Wojciech wygrywa mecz w $k$-tej partii, gdy pierwsze $k - 1$ partii to remisy, a $k$-tą wygrywa Wojciech. Zdarzenia te dla różnych $k$ wykluczają się, więc
-$$P(\text{mecz wygra Wojciech}) = \sum_{k=1}^{\infty} 0.3^{\,k-1} \cdot 0.4 = \frac{0.4}{1 - 0.3} = \frac{4}{7}.$$
+Wojciech wygrywa mecz w $k$-tej partii, gdy pierwsze $k - 1$ partii to remisy, a $k$-tą wygrywa Wojciech. Zdarzenia te dla różnych $k$ wykluczają się, więc sumujemy ich prawdopodobieństwa:
+$$P(\text{mecz wygra Wojciech}) = \underbrace{0.4}_{\text{wygrana w 1. partii}} + \underbrace{0.3 \cdot 0.4}_{\text{remis, wygrana w 2.}} + \underbrace{0.3^2 \cdot 0.4}_{\text{2 remisy, wygrana w 3.}} + \ldots = \sum_{k=1}^{\infty} 0.3^{\,k-1} \cdot 0.4.$$
+To szereg geometryczny o pierwszym wyrazie $0.4$ i ilorazie $0.3$, więc
+$$P(\text{mecz wygra Wojciech}) = \frac{0.4}{1 - 0.3} = \frac{4}{7}.$$
 
 ### c) (15 pkt)
 

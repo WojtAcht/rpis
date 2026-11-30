@@ -22,8 +22,12 @@ e)  (5 pkt) Wiadomo, że $X \le \frac12$. Oblicz prawdopodobieństwo, że $X \le
 
 ### a) (5 pkt)
 
-Dla $a > 0$: $x^a$ jest ciągła i rosnąca na $(0,1]$, $x^a \to 0$ przy $x \to 0^+$ i $1^a = 1$, więc $F$ jest ciągła, niemalejąca, z granicami $0$ w $-\infty$ i $1$ w $+\infty$, a przy tym różniczkowalna poza skończenie wieloma punktami – jest dystrybuantą rozkładu ciągłego.
-Dla $a < 0$: $x^a \to +\infty$ przy $x \to 0^+$, więc $F$ nie przyjmuje wartości w $[0,1]$. Dla $a = 0$: $F(0) = 0$, ale $F(x) = 1$ dla $0 < x \le 1$, więc granica prawostronna w $0$ wynosi $1 \ne F(0)$. $F$ nie jest prawostronnie ciągła, czyli w ogóle nie jest dystrybuantą.
+Dystrybuanta musi być niemalejąca, prawostronnie ciągła, a jej granice w $-\infty$ i $+\infty$ to $0$ i $1$. Dystrybuanta rozkładu ciągłego musi być ponadto ciągła.
+
+- $a > 0$: $x^a$ rośnie od $0$ (przy $x \to 0^+$) do $1$ (w $x = 1$), więc $F$ jest ciągła i niemalejąca – to dystrybuanta rozkładu ciągłego.
+- $a = 0$: $F(0) = 0$, a $F(x) = 1$ dla $0 < x \le 1$, więc $F$ nie jest prawostronnie ciągła w $0$.
+- $a < 0$: $x^a > 1$ dla $0 < x < 1$, więc $F$ przyjmuje wartości większe od $1$.
+
 Odpowiedź: $a > 0$.
 
 ### b) (5 pkt)
@@ -33,7 +37,6 @@ Mediana $m$ spełnia $F(m) = \frac12$: $\left(\frac14\right)^a = \frac12$, czyli
 ### c) (5 pkt)
 
 $$f(x) = F'(x) = \frac{1}{2\sqrt{x}} \quad \text{dla } 0 < x \le 1, \qquad f(x) = 0 \text{ poza tym przedziałem}.$$
-Gęstość jest nieograniczona przy $0$, ale całkowalna – to nie przeszkadza.
 
 ### d) (5 pkt)
 
