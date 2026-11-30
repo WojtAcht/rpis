@@ -16,37 +16,27 @@ d)  (8 pkt) W tym podpunkcie dopuszczamy wyrzucenie teczki: jeśli po pierwszym 
 
 ## Rozwiązanie
 
-Niech $L$ oznacza miejsce, w którym leży teczka ($D$ – pokój doktorantów, $W$ – sala wykładowa), $S_i$ miejsce przeszukiwane w dniu $i$, a $T$ dzień znalezienia teczki. Mamy $P(L=D)=0.4$ i $P(L=W)=0.6$. W c) wybór $S_1$ wyznacza niezależny rzut monetą.
-
-Jeśli na początku dnia $i$ teczka wciąż leży na swoim miejscu, to przy znanym $L$ szansa znalezienia jej tego dnia wynosi $0.25$ dla $S_i=L=D$, $0.15$ dla $S_i=L=W$ i zero dla $S_i\ne L$. Z założenia o niezależności przy ustalonym $L$ wcześniejsze niepowodzenia nie zmieniają tych szans.
+Oznaczenia: $D$ – teczka leży w pokoju doktorantów, $W$ – w sali wykładowej; $P(D)=0.4$, $P(W)=0.6$.
 
 ### a) (6 pkt)
 
-Przy wyborze $S_1=D$ mamy $P(T=1)=0.4\cdot0.25=0.10$. Przy wyborze $S_1=W$ mamy $P(T=1)=0.6\cdot0.15=0.09$. Prowadzący powinien szukać w pokoju doktorantów.
+$$P(\text{znajdzie w pokoju 1. dnia}) = P(D)\cdot 0.25 = 0.4\cdot0.25 = 0.10,$$
+$$P(\text{znajdzie w sali 1. dnia}) = P(W)\cdot 0.15 = 0.6\cdot0.15 = 0.09.$$
+Prowadzący powinien szukać w pokoju doktorantów.
 
 ### b) (8 pkt)
 
-Prowadzący szuka w pokoju ($S_1=D$). Zdarzenie $T>1$ oznacza, że nie znalazł teczki pierwszego dnia. Z treści:
-$$P(T>1\mid L=D)=1-0.25=0.75, \qquad P(T>1\mid L=W)=1,$$
-bo jeśli teczka leży w sali, a prowadzący szuka w pokoju, to na pewno jej nie znajdzie.
-
-Zdarzenia $\{L=D\}$, $\{L=W\}$ tworzą układ zupełny, więc z twierdzenia o prawdopodobieństwie całkowitym:
-$$P(T>1)=P(T>1\mid L=D)\,P(L=D)+P(T>1\mid L=W)\,P(L=W)=0.75\cdot0.4+1\cdot0.6=0.9.$$
-Ze wzoru Bayesa:
-$$P(L=D\mid T>1)=\frac{P(T>1\mid L=D)\,P(L=D)}{P(T>1)}=\frac{0.75\cdot0.4}{0.9}=\frac{0.3}{0.9}=\frac13.$$
+Szukając w pokoju, na pewno nie znajdzie teczki, która leży w sali. Ze wzoru Bayesa:
+$$P(D \mid \text{nie znalazł w pokoju}) = \frac{0.75\cdot0.4}{0.75\cdot0.4 + 1\cdot0.6} = \frac{0.3}{0.9} = \frac13.$$
 
 ### c) (8 pkt)
 
-Teraz $S_1$ jest losowe: $P(S_1=D)=P(S_1=W)=\frac12$. Z a) znamy szanse sukcesu przy każdym wyborze:
-$$P(T=1\mid S_1=D)=0.10, \qquad P(T=1\mid S_1=W)=0.09.$$
-Zdarzenia $\{S_1=D\}$, $\{S_1=W\}$ tworzą układ zupełny, więc z twierdzenia o prawdopodobieństwie całkowitym:
-$$P(T=1)=P(T=1\mid S_1=D)\,P(S_1=D)+P(T=1\mid S_1=W)\,P(S_1=W)=0.10\cdot\tfrac12+0.09\cdot\tfrac12=0.095.$$
-Ze wzoru Bayesa:
-$$P(S_1=D\mid T=1)=\frac{P(T=1\mid S_1=D)\,P(S_1=D)}{P(T=1)}=\frac{0.05}{0.095}=\frac{10}{19}\approx0.53.$$
+Ze wzoru Bayesa, z wynikami z a):
+$$P(\text{szukał w pokoju} \mid \text{znalazł 1. dnia}) = \frac{0.5\cdot0.10}{0.5\cdot0.10 + 0.5\cdot0.09} = \frac{10}{19} \approx 0.53.$$
 
 ### d) (8 pkt)
 
-Przy planie $S_1=S_2=D$ teczka musi leżeć w pokoju doktorantów, prowadzący nie może jej znaleźć pierwszego dnia, sprzątaczka nie może jej wyrzucić pierwszego wieczoru (prawdopodobieństwo $1-\frac13=\frac23$), a drugiego dnia prowadzący musi ją znaleźć. Z reguły łańcuchowej i założeń o niezależności:
-$$P(T=2)=0.4\cdot0.75\cdot\frac23\cdot0.25=0.05.$$
+Teczka musi leżeć w pokoju, pierwszego dnia nie zostać znaleziona, przetrwać wieczór i zostać znaleziona drugiego dnia:
+$$P(\text{znajdzie dopiero 2. dnia}) = 0.4\cdot0.75\cdot\frac23\cdot0.25 = 0.05.$$
 
-Źródło: adaptacja zadania 4 z MIT OpenCourseWare, 6.041/6.431, *Probabilistic Systems Analysis*, Fall 2010, Problem Set 2 (pies zagubiony w lesie) – zmieniony kontekst, te same liczby, dopisane założenie o niezależności, punktacja własna.
+Źródło: adaptacja zadania 4 z MIT OpenCourseWare, 6.041/6.431, *Probabilistic Systems Analysis*, Fall 2010, Problem Set 2 (pies zagubiony w lesie) – zmieniony kontekst, te same liczby. Oryginalne rozwiązanie (po angielsku): [Problem Set 2 Solutions](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/9ff5eda7b7032ccefe4270d5f8e2cab0_MIT6_041F10_assn02_sol.pdf).
