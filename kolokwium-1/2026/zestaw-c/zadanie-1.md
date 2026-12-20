@@ -4,7 +4,7 @@ punkty: 30
 rozdzialy: [calculus/bayes, calculus/conditional-independence]
 ---
 
-Firma korzysta z routera $R$ i dwóch łączy internetowych $A$ i $B$. Dostęp do Internetu jest możliwy wtedy i tylko wtedy, gdy router jest sprawny i działa co najmniej jedno łącze (router jest połączony szeregowo z dwoma równoległymi łączami). Prawdopodobieństwo sprawności routera wynosi $0.7$, a każdego z łączy $0.5$. Zdarzenia oznaczające sprawność poszczególnych elementów są wzajemnie niezależne.
+Firma korzysta z routera $R$ i dwóch łączy internetowych $A$ i $B$. Dostęp do Internetu jest możliwy wtedy i tylko wtedy, gdy router jest sprawny i działa co najmniej jedno łącze. Prawdopodobieństwo sprawności routera wynosi $0.7$, a każdego z łączy $0.5$. Zdarzenia oznaczające sprawność poszczególnych elementów są wzajemnie niezależne.
 
 a)  (5 pkt) Oblicz prawdopodobieństwo, że firma nie ma dostępu do Internetu.
 
